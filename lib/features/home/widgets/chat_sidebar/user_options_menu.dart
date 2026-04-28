@@ -6,7 +6,7 @@ import 'package:carrot/core/providers/auth_provider.dart';
 import 'package:carrot/core/api/__export.dart';
 import 'package:carrot/shared/components/bottom_sheet_menu.dart';
 import 'package:carrot/features/home/providers/chat_provider.dart'; // 导入ChatProvider
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 class UserOptionsMenu {

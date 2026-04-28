@@ -11,7 +11,7 @@ import 'package:carrot/features/chat/data/repositories/chat_repository.dart';
 import 'package:carrot/core/api/api_client_factory.dart';
 import 'package:carrot/core/storage/client/conversation_storage.dart';
 import 'package:carrot/core/storage/storage_factory.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/core/services/global_service.dart';
 
 /// 聊天状态管理提供者

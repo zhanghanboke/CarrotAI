@@ -7,7 +7,7 @@ import 'package:carrot/core/storage/__export.dart'; // 导入存储
 import 'package:carrot/core/api/__export.dart'; // 导入API
 import 'package:carrot/shared/models/__export.dart'; // 导入模型
 import 'package:provider/provider.dart'; // 导入Provider
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/features/app_market/env_editor_dialog.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 

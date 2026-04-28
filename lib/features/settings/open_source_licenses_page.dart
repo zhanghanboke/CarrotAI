@@ -3,7 +3,7 @@
 import 'package:flutter/material.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:http/http.dart' as http;
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 
 /// 开源组件许可证页面
 class OpenSourceLicensesPage extends StatelessWidget {

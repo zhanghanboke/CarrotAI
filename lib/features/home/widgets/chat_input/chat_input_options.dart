@@ -9,7 +9,7 @@ import 'package:carrot/core/storage/storage_factory.dart'; // 引入存储工厂
 import 'package:carrot/shared/models/app_model.dart'; // 引入应用模型
 import 'package:shared_preferences/shared_preferences.dart';
 import 'dart:convert';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 /// 聊天输入栏的各种菜单选项

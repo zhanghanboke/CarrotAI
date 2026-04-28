@@ -126,15 +126,21 @@ def determine_model(request: ChatRequest) -> str:
     Returns:
         模型名称
     """
-    if not request.model or request.model == "deepseek":
-        # 前端未传入模型名称或传入通用"deepseek"
+    if not request.model or request.model == "deepseek" or request.model == "deepseek-chat":
+        # 前端未传入模型名称或传入旧版/通用"deepseek"
         if request.use_deep_thinking:
+            if "LongCat" in settings.DEFAULT_MODEL:
+                return "LongCat-Flash-Thinking"
             return "deepseek-reasoner"
         else:
-            return "deepseek-chat"
+            return settings.DEFAULT_MODEL
+    elif request.model == "deepseek-reasoner":
+        if "LongCat" in settings.DEFAULT_MODEL:
+            return "LongCat-Flash-Thinking"
+        return "deepseek-reasoner"
     else:
         # 使用前端指定的模型
-        return settings.DEFAULT_MODEL
+        return request.model
 
 
 async def prepare_messages(request: ChatRequest, message_handler: MessageHandler) -> List[Dict[str, Any]]:

@@ -7,7 +7,7 @@ import 'package:carrot/features/home/providers/chat_provider.dart';
 import 'package:provider/provider.dart';
 import 'package:carrot/shared/models/__export.dart';
 import 'package:carrot/core/providers/auth_provider.dart'; // 导入AuthProvider
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 class ChatSidebar extends StatelessWidget {

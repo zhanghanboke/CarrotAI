@@ -1,19 +1,48 @@
 [
   {
-    "id": "deepseek",
+    "id": "LongCat-Flash-Chat",
     "icon": "smart_toy_outlined",
     "translations": {
       "zh": {
-        "name": "DeepSeek",
-        "description": "专注于深度思考和复杂推理的满血模型"
+        "name": "LongCat Flash Chat",
+        "description": "高性能通用对话模型"
       },
       "en": {
-        "name": "DeepSeek",
-        "description": "Powerful Chinese large model focused on deep thinking and complex reasoning"
+        "name": "LongCat Flash Chat",
+        "description": "High-performance general chat model"
       },
       "ja": {
-        "name": "DeepSeek",
-        "description": "深い思考と複雑な推論に特化した強力な中国語大規模モデル"
+        "name": "LongCat Flash Chat",
+        "description": "高性能汎用対話モデル"
+      }
+    },
+    "exclusiveRules": {
+      "deepThinking": {
+        "enabled": false
+      },
+      "mcpServices": {
+        "enabled": true,
+        "excludes": [
+          "deepThinking"
+        ]
+      }
+    }
+  },
+  {
+    "id": "LongCat-Flash-Thinking",
+    "icon": "psychology_alt",
+    "translations": {
+      "zh": {
+        "name": "LongCat Flash Thinking",
+        "description": "专注深度思考和复杂推理的模型"
+      },
+      "en": {
+        "name": "LongCat Flash Thinking",
+        "description": "Deep thinking and complex reasoning model"
+      },
+      "ja": {
+        "name": "LongCat Flash Thinking",
+        "description": "深い思考と複雑な推論に特化したモデル"
       }
     },
     "exclusiveRules": {

@@ -9,7 +9,7 @@ import 'package:carrot/features/home/providers/chat_provider.dart';
 import 'package:carrot/shared/models/__export.dart';
 import 'package:carrot/widgets/enhanced_code_block.dart';
 import 'package:provider/provider.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 /// 聊天消息区域组件

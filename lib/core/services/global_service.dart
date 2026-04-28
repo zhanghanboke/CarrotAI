@@ -2,7 +2,7 @@
 // 这个服务提供了一个全局的访问点，用于获取导航器键和其他全局状态
 
 import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:provider/provider.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 import 'package:carrot/core/providers/auth_provider.dart';

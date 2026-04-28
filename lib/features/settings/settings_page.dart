@@ -8,7 +8,7 @@ import 'package:carrot/core/providers/auth_provider.dart';
 import 'package:carrot/core/providers/locale_provider.dart'; // 导入 LocaleProvider
 import 'package:carrot/core/config/theme/app_theme.dart'; // 导入 AppTheme 获取默认种子颜色
 import 'package:carrot/core/config/app_config.dart'; // 导入 AppConfig 获取版本信息
-import 'package:flutter_gen/gen_l10n/app_localizations.dart'; // 导入生成的本地化文件
+import 'package:carrot/l10n/app_localizations.dart'; // 导入生成的本地化文件
 import 'package:intl/intl.dart'; // 导入数字格式化工具
 import 'package:carrot/features/settings/open_source_licenses_page.dart'; // 导入开源组件许可页面
 import 'package:carrot/core/api/api_client_factory.dart'; // 导入 API 客户端

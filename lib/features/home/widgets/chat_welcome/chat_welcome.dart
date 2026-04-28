@@ -5,7 +5,7 @@ import 'package:flutter/material.dart';
 import 'package:carrot/features/app_market/app_market_page.dart'; // 直接导入AppMarketPage，避免导入__export
 import 'package:carrot/core/providers/auth_provider.dart'; // 导入AuthProvider
 import 'package:provider/provider.dart'; // 导入Provider
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 class ChatWelcome extends StatefulWidget {

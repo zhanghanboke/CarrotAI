@@ -3,7 +3,7 @@
 
 import 'package:flutter/material.dart';
 import 'package:carrot/shared/models/app_model.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 
 /// 环境变量编辑对话框
 ///

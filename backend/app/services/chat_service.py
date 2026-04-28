@@ -26,8 +26,8 @@ async def post_chat_service(
     # 确定使用的模型
     model = determine_model(request)
 
-    # 如果是DeepSeek模型，使用专门的处理函数
-    if model.startswith("deepseek"):
+    # 如果是DeepSeek或LongCat模型，使用专门的处理函数
+    if model.startswith("deepseek") or model.startswith("LongCat") or model.startswith("longcat"):
         logger.info(f"使用DeepSeek处理函数处理模型: {model}")
         async for response in handle_deepseek_chat(request, db, user_id):
             yield response
@@ -46,12 +46,19 @@ async def post_chat_service(
 
 def determine_model(request: ChatRequest) -> str:
     """确定要使用的模型"""
-    if not request.model or request.model == "deepseek":
-        # 前端未传入模型名称或传入通用"deepseek"
+    if not request.model or request.model == "deepseek" or request.model == "deepseek-chat":
+        # 前端未传入模型名称或传入旧版/通用"deepseek"
         if request.use_deep_thinking:
+            # 根据是否思考选择更高级的模型，为了兼容这里如果DEFAULT是LongCat则智能推断
+            if "LongCat" in settings.DEFAULT_MODEL:
+                return "LongCat-Flash-Thinking"
             return "deepseek-reasoner"
         else:
-            return "deepseek-chat"
+            return settings.DEFAULT_MODEL
+    elif request.model == "deepseek-reasoner":
+        if "LongCat" in settings.DEFAULT_MODEL:
+            return "LongCat-Flash-Thinking"
+        return "deepseek-reasoner"
     else:
         # 使用前端指定的模型
-        return settings.DEFAULT_MODEL
+        return request.model

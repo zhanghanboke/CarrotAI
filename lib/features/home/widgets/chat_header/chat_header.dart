@@ -1,7 +1,7 @@
 // 聊天头部组件，显示在聊天界面顶部
 
 import 'package:flutter/material.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 
 class ChatHeader extends StatelessWidget {
   final VoidCallback? onMenuPressed;

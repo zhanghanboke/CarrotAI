@@ -1,4 +1,4 @@
-// 应用主题配置文件
+﻿// 应用主题配置文件
 // 实现符合Material 3设计风格的主题配置
 // 提供深色和浅色主题，支持动态颜色和自定义种子颜色
 
@@ -53,7 +53,7 @@ class AppTheme {
       brightness: Brightness.light, // 明确指定亮度
       fontFamily: _windowsChineseFontFamily, // 使用修正后的字体变量
       // 卡片主题 - 增加阴影和圆角
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 1, // M3 推荐较小的 Elevation
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(12),
@@ -188,7 +188,7 @@ class AppTheme {
       ),
 
       // Dialog 主题
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: colorScheme.surfaceContainerHigh, // M3 推荐颜色
         shape: RoundedRectangleBorder(
           borderRadius: BorderRadius.circular(16),
@@ -234,7 +234,7 @@ class AppTheme {
       brightness: Brightness.dark, // 明确指定亮度
       fontFamily: _windowsChineseFontFamily, // 使用修正后的字体变量
       // 卡片主题
-      cardTheme: CardTheme(
+      cardTheme: CardThemeData(
         elevation: 1,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(12)),
         shadowColor: colorScheme.shadow.withValues(alpha: 0.1),
@@ -376,7 +376,7 @@ class AppTheme {
       ),
 
       // Dialog 主题
-      dialogTheme: DialogTheme(
+      dialogTheme: DialogThemeData(
         backgroundColor: colorScheme.surfaceContainerHigh,
         shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(16)),
         elevation: 0, // 暗色模式下通常无阴影

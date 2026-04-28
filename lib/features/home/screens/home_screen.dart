@@ -11,7 +11,7 @@ import 'package:carrot/features/home/providers/chat_provider.dart'; // 导入Cha
 import 'package:provider/provider.dart'; // 导入Provider
 // 导入AuthProvider
 import 'package:carrot/features/auth/widgets/auth_wrapper.dart'; // 导入AuthWrapper
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});

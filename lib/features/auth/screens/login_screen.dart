@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:provider/provider.dart';
 import 'package:carrot/core/providers/__export.dart';
 import 'package:carrot/features/home/providers/chat_provider.dart'; // 导入ChatProvider
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 class LoginScreen extends StatefulWidget {

@@ -17,7 +17,7 @@ import 'package:carrot/core/config/theme/app_theme.dart';
 import 'package:carrot/features/home/providers/chat_provider.dart'; // 导入ChatProvider
 import 'package:carrot/core/config/app_config.dart';
 import 'package:carrot/core/services/global_service.dart'; // 导入全局服务
-import 'package:flutter_gen/gen_l10n/app_localizations.dart'; // 导入生成的本地化文件
+import 'package:carrot/l10n/app_localizations.dart'; // 导入生成的本地化文件
 import 'package:carrot/core/utils/__export.dart'; // 导入工具类
 
 void main() {

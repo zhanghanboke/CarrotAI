@@ -10,7 +10,7 @@ import 'package:carrot/shared/utils/icon_mapper.dart'; // 引入图标映射工�
 import 'package:file_picker/file_picker.dart'; // 导入文件选择器
 import 'package:shared_preferences/shared_preferences.dart'; // 导入SharedPreferences
 import 'package:carrot/shared/components/safe_text_field.dart'; // 导入安全文本输入框
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:provider/provider.dart'; // 导入Provider
 import 'package:carrot/core/providers/auth_provider.dart'; // 导入AuthProvider
 import 'package:carrot/shared/components/toast_notification.dart';

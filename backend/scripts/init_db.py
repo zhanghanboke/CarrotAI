@@ -25,7 +25,7 @@ def init_db() -> None:
 
         # 运行Alembic迁移
         logger.info("运行Alembic迁移...")
-        subprocess.run(["alembic", "upgrade", "head"], check=True)
+        subprocess.run(["python", "-m", "alembic", "upgrade", "head"], check=True)
         logger.info("Alembic迁移完成")
 
     except Exception as e:

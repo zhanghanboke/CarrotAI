@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:carrot/core/providers/__export.dart';
 import 'package:provider/provider.dart';
 import 'package:carrot/features/home/screens/home_screen.dart';
-import 'package:flutter_gen/gen_l10n/app_localizations.dart';
+import 'package:carrot/l10n/app_localizations.dart';
 import 'package:carrot/shared/components/toast_notification.dart';
 
 // AuthWrapper 现在始终显示 HomeScreen，但在需要时会要求登录
